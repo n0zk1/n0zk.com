@@ -28,8 +28,10 @@ cover:
 Understanding how AI powered extensions potentially expose your data.
 <!--more-->
 AI is starting to be more part of our daily work or are influencing more. 
-The adaption have enabled us to have AI be more part of our work without acknowledging the risk there follows along.  
+The adaption have enabled us to have AI be more part of our work without acknowledging the risk there follows along. 
+ 
 As headlines remarks many Organisatons in Enterprise scale, often try to put up roadblocks to stop the employees using specific models. The reason all behind is different for each business. Overall setting up roadblocks, may often stop or govern how an business uses AI.  
+
 AI's adoption into the workload may have leaked some extend of data there may not or may be confidential but still.  
 
 What's has been previously overseen as an risk in the various applications is the possibility of installing extensions.  
