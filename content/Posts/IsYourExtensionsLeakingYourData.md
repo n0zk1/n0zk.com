@@ -1,13 +1,13 @@
 ---
 title: "Is your extensions leaking your data?"
-date: 2026-11-26T00:30:03+09:00
+date: 2026-12-12T00:30:03+09:00
 description: "AI"
 # weight: 1
 tags: ["Research" , "AI"]
 author: "n0zk"
 showToc: true
 TocOpen: false
-draft:  true
+draft:  false
 hidemeta: false
 comments: false
 disableHLJS: true # to disable highlightjs
