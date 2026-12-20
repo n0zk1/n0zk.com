@@ -96,14 +96,6 @@ Were in such case will it be an good idea to start creating measurements at the 
 
 
 
-Conclusion
-
-Be aware that even if access restrictions are applied to prevent users from accessing specific models or agents, this does not necessarily mean that access will actually be blocked.
-This could be due to technical limitations, in the functionality of tools that have an inability to prevent the users accessing specifc models or agents. 
-
-Which has lead to our extentions
-
-
 [^1]: https://sg.finance.yahoo.com/news/goldman-restricts-traders-bankers-using-063339234.html
 [^2]: https://detect.fyi/hunting-ai-note-taking-bots-in-microsoft-teams-meetings-using-defender-xdr-with-kql-queries-db1fdb64ba51
 [^3]: https://www.ox.security/blog/malicious-chrome-extensions-steal-chatgpt-deepseek-conversations?trk=public_post_comment-text
