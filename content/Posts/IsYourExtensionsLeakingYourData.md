@@ -93,23 +93,6 @@ Microsoft Defender for Cloud Apps comes in handy as it allows to unsancion speci
 When the providers allow for both consumer and enterprise subscriptions. The curlpit might end out being the IT Security department trying to achieve better AI Security and governance, when blocking for a model used at consumer and as enterprise. 
 Were in such case will it be an good idea to start creating measurements at the network level. 
 
-#### 3. Network level 
-
-SASE? 
-
-
-#### 4. Agent layer 
-
-Agent365 
-
-
-#### 5. Extensive - Purview
-
-
-
-#### 6. Detection   
-Detection of malicious AI extentions? 
-
 
 
 
