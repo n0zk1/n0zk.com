@@ -52,9 +52,8 @@ Browsers has been now known for having malicious AI extensions, which exfiltrate
 ### Key take away   
 
 The key take aways  
-Most of the key take aways may be relevent for environments with the Microsoft Security Suite implemented.    
 
-
+*Most of the key take aways may be relevent for environments with the Microsoft Security Suite implemented.*    
 
 #### 1. Govern your Browser extensions.  
 
@@ -69,7 +68,7 @@ However one of the most recent risk is stealing entire chat histories, which can
 One of way of achieving better management and control over browser extensions is establishing a process for idetifiying, monitoring and governing the browser extensions.    
 A straight forward way to identify browser extensions would be to access their file path location.  
 
-The chromioum based browsers (Microsoft Edge, Chrome and etc.) rely on the same path.  
+The chromioum based browsers *(Microsoft Edge, Chrome and etc.)* rely on the same path.  
 `%LOCALAPPDATA%\Microsoft\Edge\User Data\Default\Extensions`  
 `%LOCALAPPDATA%\Google\Chrome\User Data\Default\Extensions`  
 
@@ -79,16 +78,18 @@ Besides the Firefox browser
 Monitoring & Hunting their behavior can be board. 
 However the observed methodology at the chromioum based browsers has been usage of the `--load-extension [^4]
 
-An additional way of monitoring in Microsoft based environments, will the opportunities be
+An additional way of monitoring in Microsoft based environments, will the opportunities be:
 
-- Microsoft Edge For Business   
+- **Microsoft Edge For Business**   
 
     If Microsoft Edge for Business is deployed at the environment.   
-    Should the the enablement of *Version monitoring* and *Extentions monitoring* be enabled.
+
+    Should the the enablement of ***Version monitoring*** and ***Extentions monitoring*** be enabled.  
+
     Enabling these capabilities allows telemetry to be collected, providing visibility into the extensions installed in the Edge browsers across the enviornment.  
     This enables centralized monitoring, identification and improved goverance of browser extensions across the environemnt. [^5]   
 
-- Microsoft Defender for Cloud Apps
+- **Microsoft Defender for Cloud Apps**
 
     If Defender For Cloud Apps is deployed at the environment.   
     Does the Defender for Cloud Apps provide an additional oversight of the models or agents used, but the telemetry of the Defender for Cloud Apps is based upon the network traffic telemetry that are collected from the Defender for Endpoints. [^6]   
@@ -96,9 +97,8 @@ An additional way of monitoring in Microsoft based environments, will the opport
 
 Both solutions have their own requirements to have them deployed.   
  
-Governing the browser extensions would possible through Intune portal or Microsoft Admin Panel.   
+Governing the browser extensions would possible through Intune portal or Microsoft Admin Panel.    
 In either of these portals will it be possible to create custom configuration or rulesets, that can be deployed across the environment. [^7]  
-
 
 #### 2. Block and allow only the allowed AI models.  
 
@@ -108,6 +108,7 @@ Microsoft Defender for Cloud Apps comes in handy as it allows to unsancion speci
 
 When the providers allow for both consumer and enterprise subscriptions. The curlpit might end out being the IT Security department trying to achieve better AI Security and governance, when blocking for a model used at consumer and as enterprise. 
 Were in such case will it be an good idea to start creating measurements at the network level. 
+
 
 
 
