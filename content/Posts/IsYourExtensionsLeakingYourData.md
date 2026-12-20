@@ -49,42 +49,41 @@ Browsers has been now known for having malicious AI extensions, which exfiltrate
 
 
 **Key take away**
-
-The key take aways 
-Most of the key take aways may be relevent for environments with the Microsoft Security Suite implemented. 
-
 ------
+The key take aways  
+Most of the key take aways may be relevent for environments with the Microsoft Security Suite implemented.    
+
 
 
 1. Govern your Browser extensions.  
 Browser extensions might be the start of mitigating the risk, without knowing which browser extension is installed, it leaves the user completely unmanaged for installing the prefered extension of their kind of the model there is prefered.  
 
-The experince with as well leaving browser extensions unmanaged or unmonitored have atleast taught, it can pose significant risks because they usually have access to browser activity, sensitive business applications, authenticated user sessions or drop malware to establish better persistance.  
+    The experince with as well leaving browser extensions unmanaged or unmonitored have atleast taught, it can pose significant risks because they usually have access to browser activity, sensitive business applications, authenticated user sessions or drop malware to establish better persistance.  
 
-However one of the most recent risk is stealing entire chat histories, which can often contain propritary code, customer data, or strateic plans.  
-
-
-One of way of achieving better management and control over browser extensions is establishing a process for idetifiying, monitoring and governing the browser extensions. 
-A straight forward way to identify browser extensions would be to access their file path location.  
-
-The chromioum based browsers (Microsoft Edge, Chrome and etc.) rely on the same path.  
-%LOCALAPPDATA%\Microsoft\Edge\User Data\Default\Extensions  
-%LOCALAPPDATA%\Google\Chrome\User Data\Default\Extensions  
-
-Besides the Firefox browser  
-%LOCALAPPDATA%\Roaming\Mozilla\Firefox\Profiles  
+    However one of the most recent risk is stealing entire chat histories, which can often contain propritary code, customer data, or strateic plans.  
 
 
-Monitoring & Hunting their behavior can be board. 
-However the observed methodology at the chromioum based browser has been used is the usage of the --load-extension [^4]
+    One of way of achieving better management and control over browser extensions is establishing a process for idetifiying, monitoring and governing the browser extensions. 
+    A straight forward way to identify browser extensions would be to access their file path location.  
 
-An additional way of monitoring in Microsoft based environments, will the following be an opportunity. 
-This requires Microsoft Edge for Business is implemented, but by enabling the version monitoring and extentions monitoring will data from the browsers be collected and gives the opportunity to monitor atleast extensions in the Edge browser. [^5] 
+    The chromioum based browsers (Microsoft Edge, Chrome and etc.) rely on the same path.  
+    %LOCALAPPDATA%\Microsoft\Edge\User Data\Default\Extensions  
+    %LOCALAPPDATA%\Google\Chrome\User Data\Default\Extensions  
 
-Governing the browser extensions would be through Intune portal or Microsoft Admin Panel [^6]  
-In either of these portals would it be possible to create custom configuration or rulesets.  
+    Besides the Firefox browser  
+    %LOCALAPPDATA%\Roaming\Mozilla\Firefox\Profiles  
 
-2. Block and allow only the allowed AI models. 
+
+    Monitoring & Hunting their behavior can be board. 
+    However the observed methodology at the chromioum based browser has been used is the usage of the --load-extension [^4]
+
+    An additional way of monitoring in Microsoft based environments, will the following be an opportunity. 
+    This requires Microsoft Edge for Business is implemented, but by enabling the version monitoring and extentions monitoring will data from the browsers be collected and gives the opportunity to monitor atleast extensions in the Edge browser. [^5] 
+
+    Governing the browser extensions would be through Intune portal or Microsoft Admin Panel - In either of these portals would it be possible to create custom configuration or rulesets.[^6] 
+
+2. Block and allow only the allowed AI models.  
+
 It might be difficult or can be challening how to block or allow for speciifc AI models. Atleast having a risk assessment of specific models that are not allowed to use due to the compliance. Provides an guidence for what shouldn't be allowed. 
 
 Microsoft Defender for Cloud Apps comes in handy as it allows to unsancion specific applications and specifically AI models that should be blocked. [^7]
@@ -93,32 +92,6 @@ When the providers allow for both consumer and enterprise subscriptions. The cur
 Were in such case will it be an good idea to start creating measurements at the network level. 
 
 
-3. Network level 
-
-SASE? 
-
-
-4. Agent layer 
-
-Agent365 
-
-
-5. Extensive - Purview
-
-
-
-6. Detection
-Detection of malicious AI extentions? 
-
-
-
-
-Conclusion
-
-Be aware that even if access restrictions are applied to prevent users from accessing specific models or agents, this does not necessarily mean that access will actually be blocked.
-This could be due to technical limitations, in the functionality of tools that have an inability to prevent the users accessing specifc models or agents. 
-
-Which has lead to our extentions
 
 
 [^1]: https://sg.finance.yahoo.com/news/goldman-restricts-traders-bankers-using-063339234.html
