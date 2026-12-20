@@ -47,18 +47,18 @@ This often doesn't leave the user of having the possibility to install their pre
 
 Browsers has been now known for having malicious AI extensions, which exfiltrates the AI Chat conversatation [^3] But it doesn't leave the communication platforms such as Slack and Microsoft Teams present the same risk, which might be about time before, we'll start to see. 
 
-
-**Key take away**   
-
 -----
+
+### Key take away   
 
 The key take aways  
 Most of the key take aways may be relevent for environments with the Microsoft Security Suite implemented.    
 
 
 
-1. Govern your Browser extensions.  
-    Browser extensions might be the start of mitigating the risk, without knowing which browser extension is installed, it leaves the user completely unmanaged for installing the prefered extension of their kind of the model there is prefered.  
+#### 1. Govern your Browser extensions.  
+
+    Browser extensions might be the start of mitigating the risk, as without knowing which browser extension is installed does it leaves the user completely unmanaged for installing the prefered extension of their kind of the model they prefarer.  
 
     The experince with as well leaving browser extensions unmanaged or unmonitored have atleast taught, it can pose significant risks because they usually have access to browser activity, sensitive business applications, authenticated user sessions or drop malware to establish better persistance.  
 
@@ -69,11 +69,11 @@ Most of the key take aways may be relevent for environments with the Microsoft S
     A straight forward way to identify browser extensions would be to access their file path location.  
 
     The chromioum based browsers (Microsoft Edge, Chrome and etc.) rely on the same path.  
-    `%LOCALAPPDATA%\Microsoft\Edge\User Data\Default\Extensions`
-    `%LOCALAPPDATA%\Google\Chrome\User Data\Default\Extensions`
+    `%LOCALAPPDATA%\Microsoft\Edge\User Data\Default\Extensions`  
+    `%LOCALAPPDATA%\Google\Chrome\User Data\Default\Extensions`  
 
     Besides the Firefox browser  
-    `LOCALAPPDATA%\Roaming\Mozilla\Firefox\Profiles`
+    `LOCALAPPDATA%\Roaming\Mozilla\Firefox\Profiles`  
 
 
     Monitoring & Hunting their behavior can be board. 
@@ -84,7 +84,7 @@ Most of the key take aways may be relevent for environments with the Microsoft S
 
     Governing the browser extensions would be through Intune portal or Microsoft Admin Panel - In either of these portals would it be possible to create custom configuration or rulesets.[^6]    
 
-2. Block and allow only the allowed AI models.  
+#### 2. Block and allow only the allowed AI models.  
 
 It might be difficult or can be challening how to block or allow for speciifc AI models. Atleast having a risk assessment of specific models that are not allowed to use due to the compliance. Provides an guidence for what shouldn't be allowed. 
 
